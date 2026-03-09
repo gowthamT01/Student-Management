@@ -1,0 +1,192 @@
+body{
+
+  background: linear-gradient(135deg,#f5f5dc,#e8d8c3);
+  min-height:100vh;
+
+color: black;
+
+  font-family: 'Poppins', sans-serif;
+
+}
+html{
+scroll-behavior:smooth;
+}
+
+
+
+.custom-navbar{
+transition: all 0.3s ease;
+}
+
+
+
+.brand-logo{
+font-size: 1.4rem;
+letter-spacing: 1px;
+}
+
+
+
+.nav-links .nav-link{
+font-weight: 500;
+margin-left: 15px;
+transition: all 0.3s ease;
+position: relative;
+}
+
+
+.nav-links .nav-link:hover{
+color: #ffc107 !important;
+transform: translateY(-2px);
+}
+
+
+
+.nav-links .nav-link::after{
+content:"";
+position:absolute;
+width:0%;
+height:2px;
+background:#f3a755;
+left:0;
+bottom:-3px;
+transition:0.3s;
+}
+
+.nav-links .nav-link:hover::after{
+width:100%;
+}
+
+
+
+@media (max-width:991px){
+
+.nav-links{
+text-align:center;
+margin-top:10px;
+}
+
+.nav-links .nav-link{
+margin:10px 0;
+}
+/* Mobile small devices */
+
+@media (max-width:400px){
+
+.brand-logo{
+font-size:14px;
+}
+
+.brand-logo svg{
+font-size:16px;
+}
+
+.navbar-toggler{
+padding:3px 6px;
+font-size:12px;
+}
+
+.nav-links .nav-link{
+font-size:14px;
+}
+
+}
+
+}
+.form-card{
+transition:0.3s;
+background: rgba(255,255,255,0.2);
+backdrop-filter: blur(10px);
+border-radius: 10px;
+color: rgb(15, 14, 14);
+}
+
+
+.form-card:hover{
+transform:translateY(-5px);
+}
+
+.table-card{
+background: rgba(255,255,255,0.2);
+backdrop-filter: blur(10px);
+border-radius: 10px;
+padding-bottom: 30px;
+color: black;
+}
+
+button{
+transition:0.2s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+
+.table{
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+}
+.glass-card{
+  
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.1);
+  border-radius:15px;
+  border:1px solid rgba(255,255,255,0.2);
+  box-shadow:0 8px 32px rgba(0,0,0,0.3);
+  color:rgb(5, 5, 5);
+
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(10px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+
+/* Footer */
+
+.footer-section {
+background-color: black;
+}
+.footer-links{
+list-style:none;
+padding:0;
+}
+
+.footer-links li{
+cursor:pointer;
+margin-bottom:8px;
+transition:0.3s;
+}
+
+.footer-links li:hover{
+color:#e7a866;
+transform:translateX(5px);
+}
+
+.social-icons svg{
+font-size:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.social-icons svg:hover{
+color:#ffc107;
+transform:scale(1.2);
+}
+
+.social-icons svg:hover{
+color:#f0a568;
+transform:scale(1.2);
+}
